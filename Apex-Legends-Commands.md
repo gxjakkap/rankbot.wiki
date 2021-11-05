@@ -9,7 +9,8 @@ Example:
 
    ![example](https://i.ibb.co/pjXcmQ0/Screenshot-70.png)
 
-2. psapexrank
+
+## 2. psapexrank
 
 **Usage:** psapexrank `psn id`
 
