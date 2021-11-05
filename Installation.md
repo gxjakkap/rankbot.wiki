@@ -1,6 +1,6 @@
 # Installation
 
-1. Get Discord bot token from [Discord Developer Portal](https://discord.com/developers/applications) 
+## 1. Get Discord bot token from [Discord Developer Portal](https://discord.com/developers/applications) 
 
 - Create Application in Discord Developer Portal
 
@@ -22,14 +22,14 @@
 
    ![token](https://i.ibb.co/XX5sY9q/Screenshot-76.png)
 
-2. Clone this repository
+## 2. Clone this repository
 
    ![clone](https://i.ibb.co/Y028djM/Screenshot-77.png) 
 
-3. Fill details in settings.py
+## 3. Fill details in settings.py
 
    ![Fill details in settings.py](https://i.ibb.co/swH8tSB/Screenshot-64.png)
 
-4. Install required modules via `pip install -r requirements.txt`
+## 4. Install required modules via `pip install -r requirements.txt`
 
-5. Run your_bot.py
+## 5. Run your_bot.py
