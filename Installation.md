@@ -32,16 +32,11 @@
 
 ## 4. Install virtualenv and activate it.
 
-- Run ```sh
-pip install virtualenv
-```
+- Run `pip install virtualenv`
 
    ![install venv](https://i.ibb.co/MGcs5ZM/Screenshot-96.png)
 
-- Run ```sh
-virtualenv venv
-``` and activate it by running ```sh
-venv/scripts/activate``` (for Linux run `source venv/bin/activate`)
+- Run `virtualenv venv` and activate it by running `venv/scripts/activate` (for Linux run `source venv/bin/activate`)
 
    ![activate](https://i.ibb.co/RNZPJG9/Screenshot-97.png)
 
