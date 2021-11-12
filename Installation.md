@@ -30,6 +30,26 @@
 
    ![Fill details in settings.py](https://i.ibb.co/swH8tSB/Screenshot-64.png)
 
-## 4. Install required modules via `pip install -r requirements.txt`
+## 4. Install virtualenv and activate it.
 
-## 5. Run your_bot.py
+- Run ```sh
+pip install virtualenv
+```
+
+   ![install venv](https://i.ibb.co/MGcs5ZM/Screenshot-96.png)
+
+- Run ```sh
+virtualenv venv
+``` and activate it by running ```sh
+venv/scripts/activate``` (for Linux run `source venv/bin/activate`)
+
+   ![activate](https://i.ibb.co/RNZPJG9/Screenshot-97.png)
+
+
+## 5. Install required modules via `pip install -r requirements.txt`
+
+   ![install requirements](https://i.ibb.co/92b4NwQ/Screenshot-98.png)
+
+## 6. Run bot.py
+
+   ![run](https://i.ibb.co/9pzjmtq/Screenshot-99.png)
