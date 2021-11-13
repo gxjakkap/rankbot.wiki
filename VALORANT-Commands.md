@@ -15,7 +15,7 @@ Example:
 
 ## 2. apvalrank *[deprecated]*
 
-**Usage: **apvalrank `ign with tagline`
+**Usage:** apvalrank `ign with tagline`
 
    `ign with tagline` APAC player's ign with tagline.
 
