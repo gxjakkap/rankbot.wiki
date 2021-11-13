@@ -46,7 +46,7 @@ Example:
    ![example](https://i.ibb.co/cQQNCQd/Screenshot-68.png)
 
 
-5. navalrank *[deprecated]*
+## 5. navalrank *[deprecated]*
 
 **Usage:** navalrank `ign with tagline`
 
