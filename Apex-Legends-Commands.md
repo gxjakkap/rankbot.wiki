@@ -12,7 +12,7 @@ Example:
 
    ![example](https://i.ibb.co/sKbVVnZ/Screenshot-93.png)
 
-## 2. pcapexrank
+## 2. pcapexrank *[deprecated]*
 
 **Usage:** apexrank `origin id`
 
@@ -23,7 +23,7 @@ Example:
 
    ![example](https://i.ibb.co/YTk2cYb/Screenshot-95.png)
 
-## 3. psapexrank
+## 3. psapexrank *[deprecated]*
 
 **Usage:** psapexrank `psn id`
 
