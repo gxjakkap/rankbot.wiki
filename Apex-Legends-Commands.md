@@ -1,4 +1,4 @@
-## 1. apexrank
+## apexrank
 
 **Usage:** apexrank `platform` `handler`
 
@@ -11,25 +11,3 @@ Returns rank for player requested.
 Example: 
 
    ![example](https://i.ibb.co/sKbVVnZ/Screenshot-93.png)
-
-## 2. pcapexrank *[deprecated]*
-
-**Usage:** apexrank `origin id`
-
-Returns rank for Origin id requested. for PC player.
-   `origin id` player's Origin username. e.g. flyaway1214
-
-Example: 
-
-   ![example](https://i.ibb.co/YTk2cYb/Screenshot-95.png)
-
-## 3. psapexrank *[deprecated]*
-
-**Usage:** psapexrank `psn id`
-
-Returns rank for PSN id requested. for Playstation player.
-   `psn id` player's Playstation Network name.
-
-Example:
-
-   ![example](https://i.ibb.co/v1s8Rbw/Screenshot-94.png)
