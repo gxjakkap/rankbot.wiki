@@ -10,4 +10,4 @@ Returns player's rank.
 
 Example:
 
-   ![example](https://i.ibb.co/D4gGKXh/Screenshot-65.png) 
+   ![example](https://i.ibb.co/NZqGCRL/Screenshot-103.png) 
