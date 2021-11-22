@@ -1,6 +1,6 @@
 Welcome to the Rankbot's wiki! Here's all you need to know about this repository.
 
-[1. Installation](https://github.com/gxjakkap/rankbot/wiki/Installation)
+[1. Installation](https://github.com/gxjakkap/rankbot/wiki/1.-Installation)
 
 [2. Apex Legends Commands](https://github.com/gxjakkap/rankbot/wiki/Apex-Legends-Commands)
 
